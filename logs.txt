@@ -1,0 +1,29 @@
+[2026-11-27 12:39:32] | Utilisateur: admin@ensa.ma | Opération: TEST_LOG | Résultat: SUCCES - Test Partie 5
+[2026-11-27 12:41:41] | Utilisateur: Anonyme | Opération: LOGIN | Résultat: ÉCHEC - Email ou mot de passe incorrect.
+[2026-11-27 12:41:41] | Utilisateur: admin@ensa.ma | Opération: LOGIN | Résultat: SUCCÈS - Authentification réussie.
+[2026-11-27 12:41:41] | Utilisateur: admin@ensa.ma | Opération: ADD_SALLE | Résultat: SUCCÈS - Salle ajoutée avec succès.
+[2026-11-27 12:41:42] | Utilisateur: admin@ensa.ma | Opération: UPDATE_SALLE | Résultat: SUCCÈS - Salle modifiée avec succès.
+[2026-11-27 12:41:42] | Utilisateur: admin@ensa.ma | Opération: GET_SALLES | Résultat: SUCCÈS - Liste des salles récupérée.
+[2026-11-27 12:41:42] | Utilisateur: admin@ensa.ma | Opération: ADD_RESERVATION | Résultat: SUCCÈS - Réservation ajoutée avec succès.
+[2026-11-27 12:41:42] | Utilisateur: admin@ensa.ma | Opération: UPDATE_RESERVATION | Résultat: SUCCÈS - Réservation modifiée avec succès.
+[2026-11-27 12:41:42] | Utilisateur: admin@ensa.ma | Opération: GET_RESERVATIONS | Résultat: SUCCÈS - Liste des réservations récupérée.
+[2026-11-27 12:41:42] | Utilisateur: admin@ensa.ma | Opération: CANCEL_RESERVATION | Résultat: SUCCÈS - Réservation annulée.
+[2026-11-27 12:41:42] | Utilisateur: admin@ensa.ma | Opération: DELETE_RESERVATION | Résultat: SUCCÈS - Réservation supprimée.
+[2026-11-27 12:41:42] | Utilisateur: admin@ensa.ma | Opération: DELETE_SALLE | Résultat: SUCCÈS - Salle supprimée avec succès.
+[2026-11-27 12:41:42] | Utilisateur: admin@ensa.ma | Opération: LOGIN | Résultat: SUCCÈS - Authentification réussie.
+[2026-11-27 12:41:42] | Utilisateur: sara@ensa.ma | Opération: LOGIN | Résultat: SUCCÈS - Authentification réussie.
+[2026-11-27 12:41:42] | Utilisateur: admin@ensa.ma | Opération: GET_SALLES | Résultat: SUCCÈS - Liste des salles récupérée.
+[2026-11-27 12:41:42] | Utilisateur: sara@ensa.ma | Opération: GET_SALLES | Résultat: SUCCÈS - Liste des salles récupérée.
+[2026-11-27 12:41:42] | Utilisateur: zakariaaithamou0@gmail.com | Opération: LOGIN | Résultat: SUCCÈS - Authentification réussie.
+[2026-11-27 12:41:42] | Utilisateur: zakariaaithamou0@gmail.com | Opération: GET_SALLES | Résultat: SUCCÈS - Liste des salles récupérée.
+[2026-11-27 12:41:42] | Utilisateur: zakariaaithamou0@gmail.com | Opération: LOGIN | Résultat: SUCCÈS - Authentification réussie.
+[2026-11-27 12:41:42] | Utilisateur: sara@ensa.ma | Opération: LOGIN | Résultat: SUCCÈS - Authentification réussie.
+[2026-11-27 12:41:42] | Utilisateur: zakariaaithamou0@gmail.com | Opération: ADD_RESERVATION | Résultat: SUCCÈS - Réservation ajoutée avec succès.
+[2026-11-27 12:41:42] | Utilisateur: sara@ensa.ma | Opération: ADD_RESERVATION | Résultat: ÉCHEC - Salle indisponible : ce créneau est déjà réservé.
+[2026-11-27 12:41:42] | Utilisateur: Anonyme | Opération: DELETE_RESERVATION | Résultat: SUCCÈS - Réservation supprimée.
+[2026-11-27 12:41:42] | Utilisateur: Anonyme | Opération: ADD_RESERVATION | Résultat: SUCCÈS - Réservation ajoutée avec succès.
+[2026-11-27 12:41:42] | Utilisateur: Anonyme | Opération: GET_RESERVATIONS | Résultat: SUCCÈS - Liste des réservations récupérée.
+[2026-11-27 12:41:42] | Utilisateur: Anonyme | Opération: DELETE_RESERVATION | Résultat: SUCCÈS - Réservation supprimée.
+[2026-11-27 12:41:42] | Utilisateur: Anonyme | Opération: GET_SALLES | Résultat: SUCCÈS - Liste des salles récupérée.
+[2026-11-27 12:57:56] | Utilisateur: admin@ensa.ma | Opération: LOGIN | Résultat: SUCCÈS - Authentification réussie.
+[2026-11-27 12:57:56] | Utilisateur: admin@ensa.ma | Opération: GET_SALLES | Résultat: SUCCÈS - Liste des salles récupérée.
